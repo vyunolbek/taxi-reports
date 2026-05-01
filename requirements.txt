@@ -1,0 +1,6 @@
+beautifulsoup4>=4.12
+reportlab>=4.2
+python-dotenv>=1.0
+lxml>=5.0
+playwright>=1.40
+pikepdf>=9
